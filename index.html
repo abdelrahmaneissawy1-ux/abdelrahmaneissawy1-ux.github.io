@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdelrahman Ibrahim Eissawy | Clinical PharmD &amp; Pharmaceutical Sciences Researcher</title>
+  <meta name="description" content="Academic portfolio and CV of Abdelrahman Ibrahim Eissawy, Clinical PharmD graduate (Alamein International University, 2026) researching pharmacovigilance, marine natural products, oncology risk prediction, and evidence synthesis." />
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-hover: #0a1d30;
+      --slate: #334155;
+      --muted: #475569;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --accent-bg: #eff6ff;
+      --accent-text: #1e40af;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--slate);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    a { color: var(--navy); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0.7rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .brand {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    nav a { color: var(--slate); }
+    nav a:hover { color: var(--navy); text-decoration: none; }
+    .btn-print {
+      background: var(--navy);
+      color: #ffffff;
+      border: 1px solid var(--navy);
+      border-radius: 0.4rem;
+      padding: 0.42rem 0.85rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-print:hover { background: var(--navy-hover); }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 1.75rem 1.25rem 3.5rem;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: 0.65rem;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+    .hero .role {
+      margin: 0.35rem 0 0.2rem;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--slate);
+    }
+    .hero .affiliation {
+      margin: 0 0 1rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .links-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.15rem;
+    }
+    .link-pill {
+      display: inline-block;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .link-pill:hover {
+      background: var(--accent-bg);
+      border-color: #bfdbfe;
+      text-decoration: none;
+    }
+    .summary-text {
+      margin: 0;
+      color: var(--slate);
+      font-size: 0.96rem;
+    }
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .section h2 {
+      margin: 0 0 1rem;
+      font-size: 1.2rem;
+      color: var(--navy);
+      padding-bottom: 0.45rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .item {
+      padding-bottom: 0.95rem;
+      margin-bottom: 0.95rem;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .item-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+    }
+    .item-title {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.98rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.14rem 0.55rem;
+      border-radius: 0.3rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--accent-bg);
+      color: var(--accent-text);
+    }
+    .item-meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin: 0.2rem 0 0.35rem;
+    }
+    .item p {
+      margin: 0.25rem 0 0;
+      font-size: 0.92rem;
+    }
+    .sw-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+    .sw-card {
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 1.1rem;
+      background: #fcfdff;
+    }
+    .sw-card h3 {
+      margin: 0 0 0.3rem;
+      font-size: 1.02rem;
+      color: var(--navy);
+    }
+    .sw-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.7rem;
+      font-size: 0.8rem;
+    }
+    .sw-links a, .sw-links code {
+      padding: 0.18rem 0.5rem;
+      border-radius: 0.3rem;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      color: var(--navy);
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.55rem 0.65rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--bg);
+      color: var(--navy);
+      font-weight: 600;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .skill-box {
+      border: 1px solid var(--border);
+      border-radius: 0.5rem;
+      padding: 1rem;
+      background: #fcfdff;
+    }
+    .skill-box h3 {
+      margin: 0 0 0.45rem;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+    .skill-box p {
+      margin: 0;
+      font-size: 0.88rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2rem;
+    }
+    @media (max-width: 640px) {
+      .hero, .section { padding: 1.15rem; }
+      .hero h1 { font-size: 1.5rem; }
+    }
+    @media print {
+      body { background: #ffffff; color: #0f172a; font-size: 10.5pt; line-height: 1.45; }
+      .topbar, .btn-print { display: none !important; }
+      .container { max-width: 100%; padding: 0; margin: 0; }
+      .hero, .section, .sw-card, .skill-box {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin-bottom: 1rem;
+        background: #ffffff;
+      }
+      .hero { border-bottom: 2px solid var(--navy); padding-bottom: 0.75rem; }
+      .section h2 { font-size: 12pt; margin-bottom: 0.5rem; }
+      .item { padding-bottom: 0.5rem; margin-bottom: 0.5rem; break-inside: avoid; }
+      .sw-grid, .skills-grid { display: block; }
+      .sw-card, .skill-box { margin-bottom: 0.6rem; break-inside: avoid; }
+      a { color: #0f2942; text-decoration: none; }
+      footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand">Abdelrahman I. Eissawy</span>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#software">Software</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills &amp; Training</a>
+        <a href="#contact">Contact</a>
+        <button class="btn-print" type="button" onclick="window.print()">Save Academic CV (PDF)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="hero">
+      <h1>Abdelrahman Ibrahim Eissawy</h1>
+      <p class="role">Clinical PharmD Graduate &amp; Pharmaceutical Sciences Researcher</p>
+      <p class="affiliation">Faculty of Pharmacy, Alamein International University (AIU), Egypt &middot; Clinical Internship (APPE, 2026-2027) &middot; Alexandria, Egypt</p>
+
+      <div class="links-bar">
+        <a class="link-pill" href="https://orcid.org/0009-0001-5196-8412" target="_blank" rel="noopener">ORCID: 0009-0001-5196-8412</a>
+        <a class="link-pill" href="https://github.com/abdelrahmaneissawy1-ux" target="_blank" rel="noopener">GitHub</a>
+        <a class="link-pill" href="https://pypi.org/user/abdelrahman-eissawy/" target="_blank" rel="noopener">PyPI</a>
+        <a class="link-pill" href="https://www.linkedin.com/in/abdelrahman-eissawy/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="link-pill" href="mailto:abdelrahman.eissawy1@gmail.com">abdelrahman.eissawy1@gmail.com</a>
+        <a class="link-pill" href="mailto:abdelrahman.eissawy.2022@Aiu.edu.eg">abdelrahman.eissawy.2022@Aiu.edu.eg</a>
+      </div>
+
+      <p class="summary-text">
+        I completed the 5-year academic coursework for the Bachelor of Pharmacy (Clinical PharmD, 5+1 program) at Alamein International University in June 2026 (CGPA 3.69/4.00; Spring 2026 Term GPA 3.97/4.00) and am completing the mandatory 6th-year clinical internship through Summer 2027. My research spans marine natural-product microbiology, inpatient hepatorenal pharmacovigilance, machine-learning risk stratification in oncology, and multi-database evidence synthesis. I am preparing applications for Fall 2027 graduate programs in Pharmaceutical Sciences, Pharmacology, Medicinal Chemistry, and Microbiology.
+      </p>
+    </section>
+
+    <section id="research" class="section">
+      <h2>Publications &amp; Active Research</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">PTEN-induced kinase 1 (PINK1) in neurodegenerative disorders</span>
+          <span class="badge">Published &middot; May 2026</span>
+        </div>
+        <div class="item-meta">Chapter 12 in <em>Protein Serine/Threonine Kinases in Neurodegenerative Disorders</em> (1st Ed., Ed. Heba Mohamed Mansour; supervised by Dr. Hisham Nematallah). Academic Press / Elsevier. ISBN 978-0-443-44173-8.</div>
+        <p>Mechanistic synthesis of PINK1 mitochondrial quality-control pathways in neurodegenerative pathology. <a href="https://doi.org/10.1016/B978-0-443-44173-8.00004-8" target="_blank" rel="noopener">DOI: 10.1016/B978-0-443-44173-8.00004-8</a>.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Isolation and Characterization of an Antibacterial <em>Priestia flexa</em> Isolate from a Marine-Associated Plant in New Alamein, Egypt</span>
+          <span class="badge">ASPET 2027 Submitted</span>
+        </div>
+        <div class="item-meta">Co-author (4th of 12) &middot; AIU Intramural Research Grant (supervised by Dr. Mai M. Abdeltawab, Dr. Nefertiti A. El-Nikhely, and Prof. Ahmed F. El-Yazbi). Abstract ID: 302036 (Submitted Dec 2026; Atlanta, GA, May 2027).</div>
+        <p>Recovered 24 bacterial isolates from coastal soil, seawater, and marine-associated plants along the New Alamein shoreline. Identified Sample 6 via 16S rRNA gene sequencing (99.66% similarity) as <em>Priestia flexa</em>, showed 0.22-um membrane-filtered cell-free supernatant activity against <em>Staphylococcus aureus</em> and <em>Bacillus</em> sp., and profiled extracellular metabolites by HPLC-MS and <em>in silico</em> molecular docking.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Machine Learning-Driven Risk Stratification and Early Prediction of Chemotherapy-Induced Febrile Neutropenia: A Randomized Clinical Trial</span>
+          <span class="badge">Ongoing Analysis &middot; AIU</span>
+        </div>
+        <p>Clinical oncology trial investigating predictive modeling and early risk stratification for chemotherapy-induced febrile neutropenia.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Systematic Review on Disulfidptosis and Regulated Cell Death Pathways</span>
+          <span class="badge">Screening &middot; Oct 2026 - Present</span>
+        </div>
+        <div class="item-meta">Research collaboration with Dr. Mohamed Teleb's team.</div>
+        <p>Multi-database evidence synthesis examining disulfidptosis, cuproptosis, ferroptosis, pyroptosis, and apoptosis across PubMed, Scopus, Embase, and Cochrane using RIS/CSV deduplication pipelines and Rayyan screening.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Clinical Predictors and Drug-Drug Interaction Burden in Hospital-Acquired Drug-Induced Liver and/or Kidney Injury (DILI/DIKI)</span>
+          <span class="badge">Graduation Project &middot; June 2026</span>
+        </div>
+        <p>Clinical PharmD graduation project at Alamein International University evaluating inpatient hepatotoxicity and nephrotoxicity predictors alongside concomitant drug-drug interaction burden.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Ferroptosis Modulation in Targeted Therapeutics</span>
+          <span class="badge">Scientific Poster &middot; Summer 2025</span>
+        </div>
+        <p>Collaborative molecular pathway investigation presented at AIU Poster Day (07/2025 - 08/2025).</p>
+      </div>
+    </section>
+
+    <section id="software" class="section">
+      <h2>Open-Source Research Software</h2>
+      <div class="sw-grid">
+        <div class="sw-card">
+          <h3>dili-rvalue-calc (v0.1.0, MIT License)</h3>
+          <p>Zero-dependency Python library, CLI, and 100% client-side browser application for CIOMS/EASL R-value and Robles-Diaz nR DILI phenotyping, FDA (2009) versus Spanish Registry Hy's Law screening, KDIGO (2012) AKI staging, race-free 2021 CKD-EPI eGFR, BSA-deindexed eGFR, Cockcroft-Gault CrCl, and inpatient regimen toxicity flags.</p>
+          <div class="sw-links">
+            <a href="https://abdelrahmaneissawy1-ux.github.io/dili-rvalue-calc/" target="_blank" rel="noopener">Web App</a>
+            <a href="https://pypi.org/project/dili-rvalue-calc/" target="_blank" rel="noopener">PyPI</a>
+            <a href="https://doi.org/10.5281/zenodo.24881932" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24881932</a>
+            <a href="https://github.com/abdelrahmaneissawy1-ux/dili-rvalue-calc" target="_blank" rel="noopener">GitHub</a>
+            <code>pip install dili-rvalue-calc</code>
+          </div>
+        </div>
+
+        <div class="sw-card">
+          <h3>prisma-ris-dedup (v0.1.0, MIT License)</h3>
+          <p>Zero-dependency Python library, CLI, and browser web application parsing PubMed (.nbib), Scopus (.ris/.csv), Embase (.ris), and Cochrane exports through a guarded 4-stage deduplication cascade with Golden Record metadata synthesis, Rayyan CSV export, and PRISMA 2020 Identification accounting.</p>
+          <div class="sw-links">
+            <a href="https://abdelrahmaneissawy1-ux.github.io/prisma-ris-dedup/" target="_blank" rel="noopener">Web App</a>
+            <a href="https://pypi.org/project/prisma-ris-dedup/" target="_blank" rel="noopener">PyPI</a>
+            <a href="https://doi.org/10.5281/zenodo.24899311" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24899311</a>
+            <a href="https://github.com/abdelrahmaneissawy1-ux/prisma-ris-dedup" target="_blank" rel="noopener">GitHub</a>
+            <code>pip install prisma-ris-dedup</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Research, Clinical &amp; Pharmaceutical Industry Experience</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Role</th>
+              <th>Organization</th>
+              <th>Period</th>
+              <th>Focus</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Medical Sales Representative Intern</td>
+              <td>Abbott Egypt (Alex West)</td>
+              <td>09/2026 - Present</td>
+              <td>Field territory management across 85-95 pharmacies and healthcare units; Brufen, Duphalac, and Influvac portfolios.</td>
+            </tr>
+            <tr>
+              <td>Research Intern</td>
+              <td>Ebhath (Remote)</td>
+              <td>09/2026 - Present</td>
+              <td>Medical and scientific information research.</td>
+            </tr>
+            <tr>
+              <td>Research Intern</td>
+              <td>Alamein International University</td>
+              <td>07/2025 - Present</td>
+              <td>Marine microbiology natural-product discovery and clinical pharmacovigilance projects.</td>
+            </tr>
+            <tr>
+              <td>Community Pharmacist</td>
+              <td>Alexandria, Egypt</td>
+              <td>07/2024 - Present</td>
+              <td>Prescription dispensing, medication safety and DDI screening, patient counseling, and inventory oversight.</td>
+            </tr>
+            <tr>
+              <td>Research Intern</td>
+              <td>Qabas Research Initiative (Remote)</td>
+              <td>07/2026 - 10/2026</td>
+              <td>Systematic review methodology and multi-database literature search strategies.</td>
+            </tr>
+            <tr>
+              <td>Summer Researcher (Synthica Track)</td>
+              <td>Youth Economy Lab Cohort 2026</td>
+              <td>07/2026 - 09/2026</td>
+              <td>Selected from 2,000+ international applicants for a 6-week intensive mentored research project.</td>
+            </tr>
+            <tr>
+              <td>Medical Representative Intern</td>
+              <td>Opella Egypt (UpGrads 3.0)</td>
+              <td>08/2026 - 09/2026</td>
+              <td>200-hour Alexandria field internship (Doliprane, Maxilase, Enterogermina, Telfast) and commercial modules.</td>
+            </tr>
+            <tr>
+              <td>Medical Representative Intern</td>
+              <td>Hikma Pharmaceuticals Egypt</td>
+              <td>07/2026 - 08/2026</td>
+              <td>255 pharmacy visits covering Suprax, Kast, Oloptasone, and Doxirazol; consultative HCP communication.</td>
+            </tr>
+            <tr>
+              <td>Research Intern</td>
+              <td>Egypt Scholars Inc.</td>
+              <td>02/2026 - 07/2026</td>
+              <td>Completed scientific research training with certificate and ES Lab coursework.</td>
+            </tr>
+            <tr>
+              <td>Medical Representative Intern</td>
+              <td>Zeta Pharma</td>
+              <td>07/2025 - 09/2025</td>
+              <td>Awarded Best Presentation Award (Alexandria &amp; Behira Team).</td>
+            </tr>
+            <tr>
+              <td>Pharmaceutical Operations Intern</td>
+              <td>Utopia Pharmaceuticals</td>
+              <td>08/2025</td>
+              <td>Exposure to QA, QC (raw materials, stability, microbiology), Production, Regulatory Affairs, and R&amp;D.</td>
+            </tr>
+            <tr>
+              <td>Industry &amp; AI Intern</td>
+              <td>Sandoz Egypt</td>
+              <td>07/2025</td>
+              <td>AI applications across Marketing, Sales, Medical Affairs, Regulatory Affairs, and Commercial Excellence.</td>
+            </tr>
+            <tr>
+              <td>Medical Representative Intern</td>
+              <td>EIPICO Pharmaceutical</td>
+              <td>08/2024 - 09/2024</td>
+              <td>Pharmacy field visits and scientific product presentations.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Laboratory, Computational &amp; Leadership Training</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Wet Lab &amp; Analytical Validation</h3>
+          <p>RP-HPLC, UV NanoDrop spectrophotometry, and TLC analytical validation (AIU Next Generation Researcher Program, supervised by Dr. Mahmoud Agami); organic synthesis (para-azidobenzoic acid from para-aminobenzoic acid); marine microbiology culturing, isolation, and biochemical screening.</p>
+        </div>
+        <div class="skill-box">
+          <h3>Computational &amp; Evidence Synthesis</h3>
+          <p>Python, R, Linux, Bash scripting, 16S rRNA sequence analysis, in silico molecular docking, statistical hypothesis testing, K-Means clustering, PRISMA 2020 systematic review pipelines, PubMed, Scopus, Embase, Cochrane, and Rayyan.</p>
+        </div>
+        <div class="skill-box">
+          <h3>Selective Programs, Certifications &amp; Societies</h3>
+          <p>Aspire Leaders Program Cohort 3 (2026); McKinsey Forward Program (2025); Wellcome Sanger Institute (Bioinformatics for Biologists: Linux, Bash, R &amp; Genomics Datasets, 2026); Johns Hopkins University (Genomic Technologies; Systematic Review and Meta-Analysis, 2026); ICGEB Meeting on Antimicrobial Resistance (Alamein, Nov 2026); WHO Antimicrobial Stewardship; University of Geneva (Precision Medicine); active member of MESPET (ID 26863), EPSF, and ASPSA.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p style="margin:0;font-size:0.94rem;">
+        Alexandria, Egypt &middot; Primary Email: <a href="mailto:abdelrahman.eissawy1@gmail.com">abdelrahman.eissawy1@gmail.com</a> &middot; University Email: <a href="mailto:abdelrahman.eissawy.2022@Aiu.edu.eg">abdelrahman.eissawy.2022@Aiu.edu.eg</a> &middot; <a href="https://orcid.org/0009-0001-5196-8412" target="_blank" rel="noopener">ORCID</a> &middot; <a href="https://www.linkedin.com/in/abdelrahman-eissawy/" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/abdelrahmaneissawy1-ux" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </section>
+
+    <footer>
+      Abdelrahman Ibrahim Eissawy &middot; Academic Portfolio &middot; Hosted on GitHub Pages
+    </footer>
+  </main>
+</body>
+</html>
